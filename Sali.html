@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Salieventos</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap y estilos propios -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Sali.css" />
+  </head>
+  <body>
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="#inicio">
+          <img src="Salilogo.png" alt="Logo Salieventos" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#animacion">Animación</a></li>
+            <li class="nav-item"><a class="nav-link" href="#planes">Planes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experiencias">Experiencias</a></li>
+            <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+            <li class="nav-item">
+              <a class="nav-link btn-sali ms-lg-2" href="#contacto">Contactar</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- INICIO -->
+      <section id="inicio" class="position-relative text-center">
+        <img
+          src="imag1.webp"
+          alt="Banner principal Salieventos"
+          class="img-fluid w-100"
+        />
+
+        <div class="position-absolute top-50 start-50 translate-middle w-100 px-3">
+          <div class="container">
+            <h1 class="display-5 fw-bold text-white p-3 p-md-4">
+              Nosotros nos encargamos de que tu celebración sea inolvidable
+            </h1>
+            <a href="#contacto" class="btn-sali mt-2">Solicitar presupuesto</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICIOS -->
+      <section id="servicios" class="container py-5">
+        <h2 class="fw-bold text-center mb-4">Servicios</h2>
+
+        <div class="row g-4 text-center">
+          <div class="col-md-4">
+            <div class="card h-100 p-3 shadow-sm">
+              <div class="card-body">
+                <h3 class="mb-3">Organización</h3>
+                <p class="mb-0">
+                  Nos ocupamos de la planificación y coordinación general de tu evento.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 p-3 shadow-sm">
+              <div class="card-body">
+                <h3 class="mb-3">Decoración</h3>
+                <p class="mb-0">
+                  Ambientamos el salón según la temática y los colores que elijas.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 p-3 shadow-sm">
+              <div class="card-body">
+                <h3 class="mb-3">Música y Luces</h3>
+                <p class="mb-0">
+                  Equipos de sonido e iluminación para acompañar cada momento de la fiesta.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CARRUSEL DE SERVICIOS -->
+      <section class="container py-4">
+        <div id="carrusel-servicios" class="carousel slide galeria-carrusel" data-bs-ride="carousel">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h3 class="fw-bold mb-0">Nuestros servicios en acción</h3>
+            <div class="d-flex gap-2">
+              <button
+                class="btn-sali carousel-nav-btn d-inline-flex align-items-center justify-content-center"
+                type="button"
+                data-bs-target="#carrusel-servicios"
+                data-bs-slide="prev"
+                aria-label="Anterior"
+              >
+                &lsaquo;
+              </button>
+              <button
+                class="btn-sali carousel-nav-btn d-inline-flex align-items-center justify-content-center"
+                type="button"
+                data-bs-target="#carrusel-servicios"
+                data-bs-slide="next"
+                aria-label="Siguiente"
+              >
+                &rsaquo;
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="animacion.jpg" class="d-block w-100 foto-ampliable" alt="Animación" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-1">Animación</h4>
+                      <p class="mb-0">Juegos, dinámicas y entretenimiento para todas las edades.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="barman.jpg" class="d-block w-100 foto-ampliable" alt="Barra de Tragos" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-1">Barra de Tragos</h4>
+                      <p class="mb-0">Servicio de barman profesional con tragos con y sin alcohol.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="lunch.jpg" class="d-block w-100 foto-ampliable" alt="Servicio de Lunch" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-1">Servicio de Lunch</h4>
+                      <p class="mb-0">Opciones saladas y dulces elaboradas para tus invitados.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="mozzos.jpg" class="d-block w-100 foto-ampliable" alt="Servicio de Mozos" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-1">Servicio de Mozos</h4>
+                      <p class="mb-0">Atención cordial y permanente en mesas durante todo el evento.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="dj.jpg" class="d-block w-100 foto-ampliable" alt="DJ y Música" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-1">DJ y Música</h4>
+                      <p class="mb-0">Selección musical en vivo adaptada a cada momento de la fiesta.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="iluminacion.jpg" class="d-block w-100 foto-ampliable" alt="Iluminación" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-1">Iluminación</h4>
+                      <p class="mb-0">Luces ambientales y efectos para pista de baile y salón.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="salon.jpg" class="d-block w-100 foto-ampliable" alt="Salón y Ambientación" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-1">Salón y Ambientación</h4>
+                      <p class="mb-0">Espacios acondicionados y decorados según tu temática.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="animacion.jpg" class="d-block w-100 foto-ampliable" alt="Animación" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-1">Animación</h4>
+                      <p class="mb-0">Juegos, dinámicas y entretenimiento para todas las edades.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="barman.jpg" class="d-block w-100 foto-ampliable" alt="Barra de Tragos" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-1">Barra de Tragos</h4>
+                      <p class="mb-0">Servicio de barman profesional con tragos con y sin alcohol.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ANIMACIÓN -->
+      <section id="animacion" class="bg-light py-5">
+        <div class="container">
+          <h2 class="fw-bold text-center mb-4">Animación</h2>
+          <p class="text-center mb-0">
+            Actividades, juegos y entretenimiento para niños y adultos durante toda la celebración.
+          </p>
+        </div>
+      </section>
+
+      <!-- CARRUSEL DE ANIMACIÓN -->
+      <section class="container py-4">
+        <div id="carrusel-animacion" class="carousel slide galeria-carrusel" data-bs-ride="carousel">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h3 class="fw-bold mb-0">Opciones de animación</h3>
+            <div class="d-flex gap-2">
+              <button
+                class="btn-sali carousel-nav-btn d-inline-flex align-items-center justify-content-center"
+                type="button"
+                data-bs-target="#carrusel-animacion"
+                data-bs-slide="prev"
+                aria-label="Anterior"
+              >
+                &lsaquo;
+              </button>
+              <button
+                class="btn-sali carousel-nav-btn d-inline-flex align-items-center justify-content-center"
+                type="button"
+                data-bs-target="#carrusel-animacion"
+                data-bs-slide="next"
+                aria-label="Siguiente"
+              >
+                &rsaquo;
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="robotled.jpg" class="d-block w-100 foto-ampliable" alt="Robot LED" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-0">Robot LED</h4>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="toro mecanico.jpg" class="d-block w-100 foto-ampliable" alt="Toro mecánico" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-0">Toro mecánico</h4>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="inflable.jpg" class="d-block w-100 foto-ampliable" alt="Inflables" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-0">Inflables</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="burbujas.jpg" class="d-block w-100 foto-ampliable" alt="Burbujas" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-0">Burbujas</h4>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="dj.jpg" class="d-block w-100 foto-ampliable" alt="DJ y Música" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-0">DJ y Música</h4>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm overflow-hidden h-100">
+                    <img src="iluminacion.jpg" class="d-block w-100 foto-ampliable" alt="Iluminación" />
+                    <div class="card-body text-center p-3">
+                      <h4 class="fw-bold mb-0">Iluminación</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PLANES -->
+      <section id="planes" class="container py-5">
+        <h2 class="fw-bold text-center mb-4">Planes</h2>
+
+        <div class="row g-4 text-center align-items-stretch">
+          <div class="col-md-4">
+            <div class="card h-100 p-3 shadow-sm">
+              <div class="card-body">
+                <h3 class="mb-3">Plan Básico</h3>
+                <p>Decoración simple y coordinación durante el evento.</p>
+                <a href="#contacto" class="btn-sali mt-2">Consultar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 p-3 shadow-sm borde-rosa">
+              <div class="card-body">
+                <span class="badge-plan mb-2">Más elegido</span>
+                <h3 class="mb-3">Plan Completo</h3>
+                <p>Organización, decoración, música, luces y animación.</p>
+                <a href="#contacto" class="btn-sali mt-2">Consultar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 p-3 shadow-sm">
+              <div class="card-body">
+                <h3 class="mb-3">Plan A Medida</h3>
+                <p>Armamos el presupuesto según tus necesidades y cantidad de invitados.</p>
+                <a href="#contacto" class="btn-sali mt-2">Consultar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCIAS -->
+      <section id="experiencias" class="bg-light py-5">
+        <div class="container">
+          <h2 class="fw-bold text-center mb-4">Experiencias</h2>
+
+          <div class="row g-4 text-center">
+            <div class="col-md-6 col-lg-4">
+              <div class="bg-white p-4 shadow-sm h-100">
+                <div class="estrellas mb-2">★★★★★</div>
+                <p class="mb-2">
+                  "Excelente atención y organización, salió todo tal como lo soñamos."
+                </p>
+                <strong class="autor-experiencia">— Cumpleaños de 15</strong>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="bg-white p-4 shadow-sm h-100">
+                <div class="estrellas mb-2">★★★★★</div>
+                <p class="mb-2">
+                  "Muy buena animación y decoración, los chicos y grandes quedaron encantados."
+                </p>
+                <strong class="autor-experiencia">— Fiesta Infantil</strong>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="bg-white p-4 shadow-sm h-100">
+                <div class="estrellas mb-2">★★★★★</div>
+                <p class="mb-2">
+                  "La música, las luces y la barra de tragos hicieron que la fiesta no parara ni un minuto."
+                </p>
+                <strong class="autor-experiencia">— Cumpleaños de 30</strong>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="bg-white p-4 shadow-sm h-100">
+                <div class="estrellas mb-2">★★★★★</div>
+                <p class="mb-2">
+                  "Se ocuparon de cada detalle y pudimos disfrutar tranquilos sin preocuparnos por nada."
+                </p>
+                <strong class="autor-experiencia">— Casamiento</strong>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="bg-white p-4 shadow-sm h-100">
+                <div class="estrellas mb-2">★★★★★</div>
+                <p class="mb-2">
+                  "Impecable el servicio de lunch y la atención de los mozos, todo riquísimo y súper puntual."
+                </p>
+                <strong class="autor-experiencia">— Aniversario</strong>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="bg-white p-4 shadow-sm h-100">
+                <div class="estrellas mb-2">★★★★★</div>
+                <p class="mb-2">
+                  "Un equipo súper cálido y profesional. Sin dudas volveríamos a elegirlos para otro evento."
+                </p>
+                <strong class="autor-experiencia">— Despedida de Año</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NOSOTROS -->
+      <section id="nosotros" class="container py-5">
+        <h2 class="fw-bold text-center mb-4">Nosotros</h2>
+
+        <div class="row align-items-center g-4">
+          <div class="col-md-6">
+            <h3 class="mb-3">Soluciones para tus eventos y celebraciones</h3>
+            <p class="text-start mb-3">
+              Con más de 8 años acompañando cumpleaños de 15, fiestas infantiles,
+              casamientos, aniversarios y encuentros corporativos, en
+              <strong>Salieventos</strong> transformamos cada idea en una
+              celebración bien planificada y llena de vida.
+            </p>
+            <p class="text-start mb-0">
+              Nos encargamos de la organización integral, ambientación y
+              decoración temática, animación para todas las edades, música,
+              iluminación, barra de tragos y servicio de lunch y mozos.
+              Cuidamos cada detalle con compromiso, puntualidad y calidez para
+              que vos y tus invitados solo tengan que disfrutar.
+            </p>
+          </div>
+
+          <div class="col-md-6 text-center text-md-end">
+            <figure class="figure mb-0">
+              <img
+                src="equipo.jpg"
+                class="img-fluid rounded-3 shadow-sm"
+                alt="Nuestro equipo"
+              />
+              <figcaption class="figure-caption text-center mt-2">
+                Nuestro equipo
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTAR -->
+      <section id="contacto" class="bg-light py-5">
+        <div class="container">
+          <h2 class="fw-bold text-center mb-4">Contactar</h2>
+
+          <div class="row justify-content-center">
+            <div class="col-md-6">
+              <form id="form-contacto" class="bg-white p-4 shadow-sm">
+                <div class="mb-3">
+                  <label for="nombre" class="form-label">Nombre</label>
+                  <input type="text" class="form-control" id="nombre" required />
+                </div>
+
+                <div class="mb-3">
+                  <label for="telefono" class="form-label">Teléfono</label>
+                  <input type="tel" class="form-control" id="telefono" required />
+                </div>
+
+                <div class="mb-3">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea class="form-control" id="mensaje" rows="3" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-sali w-100">Enviar</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer-sali text-center py-4">
+      <div class="container">
+        <p class="mb-0">&copy; 2026 Salieventos. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+   <!-- MODAL PARA AMPLIAR IMÁGENES -->
+    <div class="modal fade" id="modal-imagen" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-md">
+        <div class="modal-content bg-dark text-white border-0 rounded-4 overflow-hidden">
+          <div class="modal-header border-0 pb-2">
+            <h4 class="modal-title fs-5 text-white" id="modal-titulo"></h4>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body p-3 text-center">
+            <img src="" alt="" id="modal-img" class="img-fluid rounded-3" />
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="saliscript.js"></script>
+  </body>
+</html>
