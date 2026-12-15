@@ -1,258 +1,344 @@
-/* Reset básico */
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+/* Colores del sitio */
+:root {
+  --sali-oscuro: #18181b;
+  --sali-rosa: #e11d74;
+  --sali-rosa-hover: #be125d;
+  --sali-texto: #27272a;
 }
 
+/* Estilos generales */
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px; /* Compensa la altura de la barra fija */
 }
 
 body {
-  font-family: "Inter", Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.6;
+  font-family: "Inter", sans-serif;
+  color: var(--sali-texto);
+  cursor: default;
 }
 
-h1,
-h2,
-h3,
-h4,
-.btn-sali {
-  font-family: "Poppins", Arial, sans-serif;
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: "Poppins", sans-serif;
 }
 
-/* Barra de navegación */
-.navbar {
-  background-color: #020202;
-  padding: 15px 0;
+section[id] {
+  scroll-margin-top: 76px;
 }
 
-.navbar-brand img {
-  width: 75px;
-  height: 75px;
-  object-fit: cover;
-  border-radius: 15%;
+/* Cursor solo en campos de texto */
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+textarea,
+[contenteditable="true"] {
+  cursor: text;
 }
 
-.navbar-nav {
-  gap: 16px;
-  align-items: center;
-}
-
-.navbar-nav .nav-link {
-  color: #ffffff;
-  font-size: 1rem;
-  font-weight: 500;
-  transition: color 0.2s ease;
-}
-
-.navbar-nav .nav-link:hover,
-.navbar-nav .nav-link:focus {
-  color: #f472b6;
-}
-
-/* Botón principal */
-.btn-sali {
-  background-color: #f472b6;
-  color: #060606;
-  padding: 10px 22px;
-  border-radius: 999px;
-  text-decoration: none;
-  font-size: 1rem;
-  font-weight: bold;
-  display: inline-block;
-  border: none;
-  transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-.btn-sali:hover {
-  background-color: #f9a8d4;
-  color: #060606;
-  transform: translateY(-2px);
-}
-
-/* Ajuste en móviles cuando se despliega el menú */
-@media (max-width: 991.98px) {
-  .navbar-nav {
-    padding-top: 16px;
-    gap: 10px;
-  }
-
-  .btn-sali {
-    margin-top: 8px;
-  }
-}
-
-/* Banner principal */
-#inicio img {
-  max-height: 85vh;
-  object-fit: cover;
-}
-
-/* Degradado oscuro sobre el banner para que se lea bien el título */
-#inicio::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(2, 2, 2, 0.45),
-    rgba(2, 2, 2, 0.7)
-  );
-  z-index: 1;
-}
-
-#inicio > .position-absolute {
-  z-index: 2;
-}
-
-/* Títulos y textos en secciones con fondo claro */
-main section:not(#inicio) h2 {
-  font-size: 2rem;
-  line-height: 1.25;
-  color: #060606;
-  padding-bottom: 12px;
-}
-
-/* Línea rosa debajo de cada título principal */
-main section:not(#inicio) h2::after {
-  content: "";
-  display: block;
-  width: 60px;
-  height: 4px;
-  background-color: #f472b6;
-  border-radius: 999px;
-  margin: 10px auto 0;
-}
-
-main section:not(#inicio) h3 {
-  font-size: 1.35rem;
-  line-height: 1.35;
-  color: #060606;
-}
-
-main section:not(#inicio) h4 {
-  font-size: 1.125rem;
-  line-height: 1.4;
-  color: #060606;
-}
-
-main section:not(#inicio) p,
-main section:not(#inicio) label,
-main section:not(#inicio) .autor-experiencia,
-main section:not(#inicio) .figure-caption {
-  font-size: 1rem;
-  line-height: 1.6;
-  color: #060606;
-}
-
-/* Tarjetas y cajas con bordes suaves */
-.card,
-#experiencias .bg-white,
-#form-contacto {
-  border-radius: 16px;
-  border: 1px solid rgba(0, 0, 0, 0.06);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.card:hover,
-#experiencias .bg-white:hover {
-  transform: translateY(-3px);
-}
-
-/* Plan destacado */
-.borde-rosa {
-  border: 2px solid #f472b6;
-}
-
-.badge-plan {
-  display: inline-block;
-  background-color: #f472b6;
-  color: #060606;
-  font-size: 0.85rem;
-  font-weight: bold;
-  padding: 4px 12px;
-  border-radius: 999px;
-}
-
-/* Estrellas en experiencias */
-.estrellas {
-  color: #f472b6;
-  font-size: 1rem;
-  letter-spacing: 2px;
-}
-
-/* Campos del formulario */
-#form-contacto .form-control {
-  border-radius: 10px;
-}
-
-#form-contacto .form-control:focus {
-  border-color: #f472b6;
-  box-shadow: 0 0 0 0.2rem rgba(244, 114, 182, 0.25);
-}
-
-/* Carrusel galería */
-.galeria-carrusel .carousel-item img {
-  height: 220px;
-  object-fit: cover;
-}
-
+a,
+button,
 .foto-ampliable {
   cursor: pointer;
 }
 
-/* Ajuste del contenedor y la imagen dentro del pop-up */
+/* Barra superior */
+.navbar {
+  background-color: var(--sali-oscuro);
+}
+
+.navbar-brand img {
+  height: 44px;
+  width: auto;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus,
+.navbar-dark .navbar-nav .nav-link:active {
+  color: var(--sali-rosa);
+}
+
+.navbar-dark .navbar-nav .nav-link.btn-sali {
+  color: #ffffff;
+}
+
+.navbar-dark .navbar-nav .nav-link.btn-sali:hover,
+.navbar-dark .navbar-nav .nav-link.btn-sali:focus,
+.navbar-dark .navbar-nav .nav-link.btn-sali:active {
+  background-color: var(--sali-rosa-hover);
+  color: #ffffff;
+}
+
+/* Botones */
+.btn-sali {
+  display: inline-block;
+  background-color: var(--sali-rosa);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  border: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-sali:hover,
+.btn-sali:focus {
+  background-color: var(--sali-rosa-hover);
+  color: #ffffff;
+}
+
+.carousel-nav-btn {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+/* Portada */
+.hero-sali {
+  min-height: 380px;
+  max-height: 75vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-img {
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+.hero-content {
+  z-index: 2;
+  width: 100%;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.hero-content h1 {
+  font-size: clamp(1.35rem, 3.5vw, 3rem);
+  line-height: 1.2;
+}
+
+/* Carruseles y modal de tamaño fijo */
+.foto-ampliable {
+  height: 220px;
+  object-fit: cover;
+}
+
 #modal-imagen .modal-dialog {
-  max-width: fit-content;
+  width: calc(100% - 2rem);
+  max-width: 720px;
+  margin: 1rem auto;
+}
+
+#modal-imagen .modal-content {
+  width: 100%;
+}
+
+#modal-imagen .modal-header {
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+#modal-imagen .modal-body {
+  width: 100%;
+  height: 420px;
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
 }
 
 #modal-img {
+  width: 100%;
+  height: 100%;
   display: block;
-  max-width: 88vw;
-  max-height: 75vh;
-  width: auto;
-  height: auto;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
 }
 
-@media (max-width: 575.98px) {
-  #modal-img {
-    max-width: 92vw;
-    max-height: 70vh;
-  }
+/* Planes y experiencias */
+.borde-rosa {
+  border: 2px solid var(--sali-rosa);
 }
 
-/* En móvil: mostrar solo la primera tarjeta de cada slide */
-@media (max-width: 767.98px) {
-  .galeria-carrusel .carousel-item .col-md-4:not(:first-child) {
-    display: none;
-  }
-
-  .galeria-carrusel .carousel-item img {
-    height: 240px;
-  }
+.badge-plan {
+  display: inline-block;
+  background-color: var(--sali-rosa);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
 }
 
-.galeria-carrusel .carousel-nav-btn {
-  width: 2.5rem;
-  height: 2.5rem;
-  padding: 0;
-  font-size: 1.4rem;
-  line-height: 1;
-  margin-top: 0;
+.estrellas {
+  color: #f59e0b;
+  letter-spacing: 2px;
+}
+
+.autor-experiencia {
+  color: var(--sali-rosa);
 }
 
 /* Pie de página */
 .footer-sali {
-  background-color: #020202;
+  background-color: #18181b;
+  color: #e4e4e7;
+}
+
+.footer-logo {
+  height: 44px;
+  width: auto;
+}
+
+.footer-texto {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #d4d4d8;
+}
+
+.footer-social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: #18181b;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-social-btn:hover,
+.footer-social-btn:focus {
+  background-color: var(--sali-rosa);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.footer-titulo {
+  color: #ffffff;
+  font-size: 1.15rem;
+}
+
+.footer-links a {
+  color: #d4d4d8;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus {
+  color: var(--sali-rosa);
+}
+
+.footer-horarios {
+  color: #d4d4d8;
+  font-size: 0.95rem;
+}
+
+.footer-contacto-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: #18181b;
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.footer-contacto-label {
+  font-size: 0.85rem;
+  color: #a1a1aa;
+  line-height: 1.25;
+}
+
+.footer-contacto-dato {
+  font-size: 0.95rem;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.footer-contacto-link {
+  text-decoration: none;
+}
+
+.footer-contacto-link .footer-contacto-icon,
+.footer-contacto-link .footer-contacto-dato {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.footer-contacto-link:hover .footer-contacto-icon,
+.footer-contacto-link:focus .footer-contacto-icon {
+  background-color: var(--sali-rosa);
   color: #ffffff;
 }
 
-.footer-sali p {
-  font-size: 1rem;
-  color: #ffffff;
+.footer-contacto-link:hover .footer-contacto-dato,
+.footer-contacto-link:focus .footer-contacto-dato {
+  color: var(--sali-rosa);
+}
+
+.footer-break {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.9rem;
+  color: #d4d4d8;
+}
+
+/* Celular y tablet */
+@media (max-width: 991.98px) {
+  .navbar-collapse .navbar-nav {
+    align-items: flex-start;
+    gap: 0.25rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .navbar-collapse .navbar-nav .nav-link.btn-sali {
+    margin-left: 0;
+    margin-top: 0.35rem;
+    width: auto;
+    text-align: center;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-sali {
+    min-height: 280px;
+    max-height: 60vh;
+  }
+
+  .hero-content .btn-sali {
+    padding: 0.5rem 1.1rem;
+    font-size: 0.9rem;
+  }
+
+  #modal-imagen .modal-body {
+    height: 300px;
+  }
 }

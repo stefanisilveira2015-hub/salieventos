@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Salieventos</title>
 
-    <!-- Fuentes -->
+    <!-- Tipografías -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,15 +13,19 @@
       rel="stylesheet"
     />
 
-    <!-- Bootstrap y estilos propios -->
+    <!-- Bootstrap, iconos y hoja de estilos -->
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- BARRA DE NAVEGACIÓN -->
+    <!-- Menú principal -->
     <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
       <div class="container">
         <a class="navbar-brand" href="#inicio">
@@ -57,25 +61,26 @@
     </nav>
 
     <main>
-      <!-- INICIO -->
-      <section id="inicio" class="position-relative text-center">
+      <!-- Portada -->
+      <section id="inicio" class="hero-sali position-relative overflow-hidden text-center">
         <img
           src="imag1.webp"
           alt="Banner principal Salieventos"
-          class="img-fluid w-100"
+          class="hero-img w-100 h-100"
         />
+        <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
 
-        <div class="position-absolute top-50 start-50 translate-middle w-100 px-3">
+        <div class="hero-content position-relative d-flex align-items-center justify-content-center h-100 px-3">
           <div class="container">
-            <h1 class="display-5 fw-bold text-white p-3 p-md-4">
+            <h1 class="fw-bold text-white mb-3">
               Nosotros nos encargamos de que tu celebración sea inolvidable
             </h1>
-            <a href="#contacto" class="btn-sali mt-2">Solicitar presupuesto</a>
+            <a href="#contacto" class="btn-sali mt-1">Solicitar presupuesto</a>
           </div>
         </div>
       </section>
 
-      <!-- SERVICIOS -->
+      <!-- Servicios -->
       <section id="servicios" class="container py-5">
         <h2 class="fw-bold text-center mb-4">Servicios</h2>
 
@@ -115,7 +120,7 @@
         </div>
       </section>
 
-      <!-- CARRUSEL DE SERVICIOS -->
+      <!-- Carrusel de servicios -->
       <section class="container py-4">
         <div id="carrusel-servicios" class="carousel slide galeria-carrusel" data-bs-ride="carousel">
           <div class="d-flex justify-content-between align-items-center mb-3">
@@ -251,7 +256,7 @@
         </div>
       </section>
 
-      <!-- ANIMACIÓN -->
+      <!-- Animación -->
       <section id="animacion" class="bg-light py-5">
         <div class="container">
           <h2 class="fw-bold text-center mb-4">Animación</h2>
@@ -261,7 +266,7 @@
         </div>
       </section>
 
-      <!-- CARRUSEL DE ANIMACIÓN -->
+      <!-- Carrusel de animación -->
       <section class="container py-4">
         <div id="carrusel-animacion" class="carousel slide galeria-carrusel" data-bs-ride="carousel">
           <div class="d-flex justify-content-between align-items-center mb-3">
@@ -356,7 +361,7 @@
         </div>
       </section>
 
-      <!-- PLANES -->
+      <!-- Planes -->
       <section id="planes" class="container py-5">
         <h2 class="fw-bold text-center mb-4">Planes</h2>
 
@@ -394,7 +399,7 @@
         </div>
       </section>
 
-      <!-- EXPERIENCIAS -->
+      <!-- Experiencias -->
       <section id="experiencias" class="bg-light py-5">
         <div class="container">
           <h2 class="fw-bold text-center mb-4">Experiencias</h2>
@@ -463,7 +468,7 @@
         </div>
       </section>
 
-      <!-- NOSOTROS -->
+      <!-- Nosotros -->
       <section id="nosotros" class="container py-5">
         <h2 class="fw-bold text-center mb-4">Nosotros</h2>
 
@@ -500,7 +505,7 @@
         </div>
       </section>
 
-      <!-- CONTACTAR -->
+      <!-- Contacto -->
       <section id="contacto" class="bg-light py-5">
         <div class="container">
           <h2 class="fw-bold text-center mb-4">Contactar</h2>
@@ -531,33 +536,175 @@
       </section>
     </main>
 
-    <!-- PIE DE PÁGINA -->
-    <footer class="footer-sali text-center py-4">
+    <!-- Pie de página -->
+    <footer class="footer-sali pt-5 pb-4">
       <div class="container">
-        <p class="mb-0">&copy; 2026 Salieventos. Todos los derechos reservados.</p>
+        <div class="row g-4 pb-4">
+          <!-- Logo, texto y redes -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="d-flex flex-column align-items-start gap-3">
+              <a href="#inicio" aria-label="Ir al inicio">
+                <img
+                  src="Salilogo.png"
+                  alt="Logo Salieventos"
+                  class="footer-logo flex-shrink-0"
+                />
+              </a>
+              <div class="min-w-0">
+                <p class="footer-texto mb-2">
+                  Tu web es el lienzo de tu marca. Creamos celebraciones y experiencias
+                  donde la creatividad, la música y cada detalle se encuentran.
+                </p>
+                <div class="d-flex align-items-center flex-wrap gap-2 mt-2">
+                  <a
+                    href="https://www.instagram.com/"
+                    class="footer-social-btn"
+                    aria-label="Instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-instagram"></i>
+                  </a>
+                  <a
+                    href="https://x.com/"
+                    class="footer-social-btn"
+                    aria-label="Twitter"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-twitter-x"></i>
+                  </a>
+                  <a
+                    href="https://www.facebook.com/"
+                    class="footer-social-btn"
+                    aria-label="Facebook"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-facebook"></i>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/"
+                    class="footer-social-btn"
+                    aria-label="LinkedIn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-linkedin"></i>
+                  </a>
+                  <a
+                    href="https://www.whatsapp.com/"
+                    class="footer-social-btn"
+                    aria-label="WhatsApp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="bi bi-whatsapp"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Enlaces -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h5 class="footer-titulo fw-bold mb-3">Información</h5>
+            <ul class="list-unstyled footer-links d-flex flex-column gap-2 mb-0">
+              <li><a href="#inicio">Inicio</a></li>
+              <li><a href="#servicios">Servicios</a></li>
+              <li><a href="#animacion">Animación</a></li>
+              <li><a href="#planes">Planes</a></li>
+              <li><a href="#experiencias">Experiencias</a></li>
+              <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+          </div>
+
+          <!-- Horarios -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h5 class="footer-titulo fw-bold mb-3">Horarios</h5>
+            <ul class="list-unstyled footer-horarios d-flex flex-column gap-3 mb-0">
+              <li>Lunes-Viernes: 09:00-18:00</li>
+              <li>Sábados: 10:00-17:00</li>
+              <li>Domingos: 10:00-16:00</li>
+            </ul>
+          </div>
+
+          <!-- Contacto -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <h5 class="footer-titulo fw-bold mb-3">Contacto:</h5>
+
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=la+costa+1234"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-contacto-link d-flex align-items-start gap-3 mb-3"
+            >
+              <span class="footer-contacto-icon flex-shrink-0">
+                <i class="bi bi-geo-alt-fill"></i>
+              </span>
+              <div class="min-w-0 footer-break">
+                <div class="footer-contacto-label">Dirección:</div>
+                <div class="footer-contacto-dato">la costa 1234</div>
+              </div>
+            </a>
+
+            <a
+              href="tel:+123456789"
+              class="footer-contacto-link d-flex align-items-start gap-3 mb-3"
+            >
+              <span class="footer-contacto-icon flex-shrink-0">
+                <i class="bi bi-telephone-fill"></i>
+              </span>
+              <div class="min-w-0 footer-break">
+                <div class="footer-contacto-label">Teléfono:</div>
+                <div class="footer-contacto-dato">+123 456 789</div>
+              </div>
+            </a>
+
+            <a
+              href="mailto:salieventos@gmail.com"
+              class="footer-contacto-link d-flex align-items-start gap-3"
+            >
+              <span class="footer-contacto-icon flex-shrink-0">
+                <i class="bi bi-envelope-fill"></i>
+              </span>
+              <div class="min-w-0 footer-break">
+                <div class="footer-contacto-label">Email:</div>
+                <div class="footer-contacto-dato">salieventos@gmail.com</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom pt-3 mt-2 text-center">
+          <p class="mb-0 footer-copy">
+            Copyright: &copy; 2026 Salieventos. Todos los derechos reservados.
+          </p>
+        </div>
       </div>
     </footer>
 
-<!-- MODAL PARA AMPLIAR IMÁGENES -->
-<div class="modal fade" id="modal-imagen" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-lg">
-    <div class="modal-content bg-dark text-white border-0 rounded-4 overflow-hidden">
-      <div class="modal-header border-0 pb-2">
-        <h4 class="modal-title fs-5 text-white" id="modal-titulo"></h4>
-        <button
-          type="button"
-          class="btn-close btn-close-white"
-          data-bs-dismiss="modal"
-          aria-label="Cerrar"
-        ></button>
-      </div>
-      <div class="modal-body p-3 d-flex justify-content-center align-items-center">
-        <img src="" alt="" id="modal-img" class="rounded-3" />
+    <!-- Ventana para ver fotos en grande -->
+    <div class="modal fade" id="modal-imagen" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-white border-0 rounded-4 overflow-hidden">
+          <div class="modal-header border-0 py-3 px-4">
+            <h4 class="modal-title fs-5 text-white mb-0" id="modal-titulo"></h4>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body p-0">
+            <img src="" alt="" id="modal-img" />
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-</div>
-    
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
   </body>
